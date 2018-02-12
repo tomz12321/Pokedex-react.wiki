@@ -78,7 +78,7 @@ pokemonNameOnChange():
 
 searchPokemon():
 * A function of submitting id and fetch the result.
-* A function need an error handler, throw and catch
+* A function needs an error handler, throw and catch
 
 ` constructor(){
   }`
