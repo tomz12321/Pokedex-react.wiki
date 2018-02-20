@@ -57,3 +57,8 @@
 `npm install react-router-dom`
 
 `yarn remove react-router`
+
+# Reset
+`git reset --soft head^ `
+
+// for resetting and editing the commit message
