@@ -1,4 +1,4 @@
-### 27/02/2018 self learned Functions Rest Parameters
+### 27/02/2018 Functions Rest Parameters self learned note
 
 `function sum(...theArgs) {
   return theArgs.reduce((previous, current) => { 
