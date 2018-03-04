@@ -1,3 +1,5 @@
+25/02/2018 Redux self-learned note
+
 # Install redux and react-redux
 `npm install redux react-redux`
 
