@@ -90,6 +90,12 @@ searchPokemon():
 `  searchPokemon(event){    
   }`
 
+# Promise
+
+[Promise](https://www.fullstackreact.com/30-days-of-react/day-15/)
+
+> As defined by the Mozilla, a Promise object is used for handling asynchronous computations which has some important guarantees that are difficult to handle with the callback method.
+
 # CLI git
 `git init`
 
