@@ -96,6 +96,25 @@ searchPokemon():
 
 > As defined by the Mozilla, a Promise object is used for handling asynchronous computations which has some important guarantees that are difficult to handle with the callback method.
 
+`function getPokemonResult(idOrName){`
+        
+        // in Angular
+        var deferred =$q.defer();
+
+        $http({
+            method : "get",
+            url : "https://pokeapi.co/api/v2/pokemon/" + idOrName
+        }).
+        then(function(result){
+            deferred.resolve(result.data);
+        }, function(response){
+            console.log(response);
+            deferred.reject(response);
+        });
+
+        return deferred.promise;
+    };
+
 # CLI git
 `git init`
 
