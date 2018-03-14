@@ -51,7 +51,7 @@
 
 `git pull`
 
-# npm-route
+# npm react-route
 `npm install react-router`
 
 `npm install react-router-dom`
