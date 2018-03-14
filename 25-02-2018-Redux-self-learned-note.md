@@ -13,6 +13,8 @@ Task:
 Create Reducer
 https://redux.js.org/basics/reducers
 
+![](https://c4fb4c2f-54ba-49b6-b4ed-acb141ced43e-bluemix.cloudant.com/ghost-ghost-images/ReduxFlow/content/images/2016/06/ReduxFlow.png)
+
 # Resource in Taiwan (Open source project)
 
 COSCUP
