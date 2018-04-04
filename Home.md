@@ -1,1 +1,9 @@
 Welcome to the Pokedex-react wiki!
+
+### A list of Self learning notes
+* [11 02 2018 ReactJS Self learned](https://github.com/tomz12321/Pokedex-react/wiki/11-02-2018-ReactJS-Self-learned) 
+* [18 02 2018 JS Data Type](https://github.com/tomz12321/Pokedex-react/wiki/18-02-2018-JS-Data-Type)
+* [19 02 2018 Git and npm react route](https://github.com/tomz12321/Pokedex-react/wiki/19-02-2018-Git-and-npm-react-route)
+* [25 02 2018 Redux self learned note](https://github.com/tomz12321/Pokedex-react/wiki/25-02-2018-Redux-self-learned-note)
+* [27 02 2018 Functions Rest Parameters self learned](https://github.com/tomz12321/Pokedex-react/wiki/27-02-2018-Functions-Rest-Parameters-self-learned)
+* [27 02 2018 Self learned Credit card](https://github.com/tomz12321/Pokedex-react/wiki/27-02-2018-Self-learned-Credit-card)
