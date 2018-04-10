@@ -7,3 +7,4 @@ Welcome to the Pokedex-react wiki!
 * [25 02 2018 Redux self learned note](https://github.com/tomz12321/Pokedex-react/wiki/25-02-2018-Redux-self-learned-note)
 * [27 02 2018 Functions Rest Parameters self learned](https://github.com/tomz12321/Pokedex-react/wiki/27-02-2018-Functions-Rest-Parameters-self-learned)
 * [27 02 2018 Self learned Credit card](https://github.com/tomz12321/Pokedex-react/wiki/27-02-2018-Self-learned-Credit-card)
+* [10 04 2018 Deploy React app on Heroku.app](https://github.com/tomz12321/Pokedex-react/wiki/10-04-2018-Deploy-React-app-on-Heroku.app)
