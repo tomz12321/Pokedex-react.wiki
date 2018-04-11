@@ -2,7 +2,7 @@
 
 # Git
 
-`git add src/App.js'`
+`git add src/App.js`
 
 `git commit -m "print out error type"`
 
