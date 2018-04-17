@@ -8,3 +8,6 @@ https://devcenter.heroku.com/articles/getting-started-with-nodejs
 
 ### Create-react-app-buildpack
 https://github.com/mars/create-react-app-buildpack#user-content-create-the-heroku-app
+
+### Pokedex-React Demo site:
+https://calm-sands-66061.herokuapp.com/search
