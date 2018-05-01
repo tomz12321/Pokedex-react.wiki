@@ -66,7 +66,7 @@ master is the main tree
 
 `git remote set-url origin https://yourusername@github.com/user/repo.git`
 
-`//Then, the interface will ask you fro password` 
+`//Then, the interface will ask you for password` 
 
 ### Stackoverflow: Error code 403 Push failed
 [Pushing-to-git-returning-error-code-403-fatal-http-request-failed](https://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-403-fatal-http-request-failed)
