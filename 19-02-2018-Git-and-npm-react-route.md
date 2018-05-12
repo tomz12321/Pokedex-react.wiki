@@ -56,7 +56,7 @@
 
 `npm install react-router-dom`
 
-`yarn remove react-router`
+`yarn remove react-router` //We found that react-router was installed while we create react-app
 
 # Reset
 `git reset --soft head^ `
