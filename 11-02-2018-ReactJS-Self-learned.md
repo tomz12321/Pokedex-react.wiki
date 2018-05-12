@@ -68,7 +68,7 @@ Or
 # Create Constructor and Two Functions
 
 constructor():
-* Set to super:
+* Call parent class's constructor:
 `super()`
 
 2 variables:
