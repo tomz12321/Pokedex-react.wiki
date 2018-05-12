@@ -20,6 +20,12 @@
 
 `yarn global add webpack-dev-server`
 
+Or
+
+`npm install webpack-dev-server --save-dev` 
+
+//Note: While you can install and run webpack-dev-server globally, we recommend installing it locally. webpack-dev-server will always use a local installation over a global one.
+
 `create-react-app test`
 
 `npm run eject`
