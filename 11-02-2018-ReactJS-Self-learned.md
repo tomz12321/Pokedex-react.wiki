@@ -4,13 +4,15 @@
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-`brew install node`
+`brew install node` //After install node, we will get a package management tool npm
 
 # Node and npm
 
 `npm install -g npm`
 
-`brew install yarn`
+`brew install yarn` 
+
+//Install yarn, we will have another package management tool (Warning: Sometime npm and yarn will have some conflicts, but mostly they work fine.)
 
 `yarn global add create-react-app`
 
