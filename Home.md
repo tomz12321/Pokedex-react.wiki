@@ -10,4 +10,4 @@ Welcome to the Pokedex-react wiki!
 * [10 04 2018 Deploy React app on Heroku.app](https://github.com/tomz12321/Pokedex-react/wiki/10-04-2018-Deploy-React-app-on-Heroku.app)
 * [29 04 2018 Javascript for beginners](https://github.com/tomz12321/Pokedex-react/wiki/29-04-2018-Free-workshop,-Javascript-for-beginners,-note---Le-Wagon-Thornbury)
 * [01 05 2018 Git and Github for beginners](https://github.com/tomz12321/Pokedex-react/wiki/01-05-2018-Note-of-Git-and-Github-workshop-for-beginners)
-* [03 06 2018 Meteor] (https://github.com/tomz12321/Pokedex-react/wiki/03-06-2018-Meteor)
+* [03 06 2018 Meteor](https://github.com/tomz12321/Pokedex-react/wiki/03-06-2018-Meteor)
