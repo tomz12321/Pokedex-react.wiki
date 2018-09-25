@@ -12,3 +12,4 @@ Welcome to the Pokedex-react wiki!
 * [01 05 2018 Git and Github for beginners](https://github.com/tomz12321/Pokedex-react/wiki/01-05-2018-Note-of-Git-and-Github-workshop-for-beginners)
 * [03 06 2018 Meteor](https://github.com/tomz12321/Pokedex-react/wiki/03-06-2018-Meteor)
 * [08 08 2018 Git-cli note](https://github.com/tomz12321/Pokedex-react/wiki/08-08-2018-Git-cli-note)
+* [25 09 2018 Comparison of java web application](https://github.com/tomz12321/Pokedex-react/wiki/25-09-2018-Comparison-of-java-web-application)
