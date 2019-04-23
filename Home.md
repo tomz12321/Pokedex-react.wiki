@@ -7,7 +7,6 @@ Welcome to the Pokedex-react wiki!
 * [25 02 2018 Redux self learned note](https://github.com/tomz12321/Pokedex-react/wiki/25-02-2018-Redux-self-learned-note)
 * [27 02 2018 Functions Rest Parameters self learned](https://github.com/tomz12321/Pokedex-react/wiki/27-02-2018-Functions-Rest-Parameters-self-learned)
 * [27 02 2018 Self learned Credit card](https://github.com/tomz12321/Pokedex-react/wiki/27-02-2018-Self-learned-Credit-card)
-* [10 04 2018 Deploy React app on Heroku.app](https://github.com/tomz12321/Pokedex-react/wiki/10-04-2018-Deploy-React-app-on-Heroku.app)
 * [29 04 2018 Javascript for beginners](https://github.com/tomz12321/Pokedex-react/wiki/29-04-2018-Free-workshop,-Javascript-for-beginners,-note---Le-Wagon-Thornbury)
 * [01 05 2018 Git and Github for beginners](https://github.com/tomz12321/Pokedex-react/wiki/01-05-2018-Note-of-Git-and-Github-workshop-for-beginners)
 * [03 06 2018 Meteor](https://github.com/tomz12321/Pokedex-react/wiki/03-06-2018-Meteor)
