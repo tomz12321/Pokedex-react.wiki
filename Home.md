@@ -12,4 +12,5 @@ Welcome to the Pokedex-react wiki!
 * [03 06 2018 Meteor](https://github.com/tomz12321/Pokedex-react/wiki/03-06-2018-Meteor)
 * [08 08 2018 Git-cli note](https://github.com/tomz12321/Pokedex-react/wiki/08-08-2018-Git-cli-note)
 * [25 09 2018 Comparison of java web application](https://github.com/tomz12321/Pokedex-react/wiki/25-09-2018-Comparison-of-java-web-application)
+* [23 04 2019 Note of Deployment Heroku build npm and yarn conflict](https://github.com/tomz12321/Pokedex-react/wiki/23-04-2019-Note-of-Deployment-Heroku-build---npm-and-yarn-conflict)
 * [24 04 2019 Deploy React app on Heroku.app](https://github.com/tomz12321/Pokedex-react/wiki/24-04-2019-Deploy-React-app-on-Heroku.app)
