@@ -16,3 +16,4 @@ Welcome to the Pokedex-react wiki!
 * [24 04 2019 Deploy React app on Heroku.app](https://github.com/tomz12321/Pokedex-react/wiki/24-04-2019-Deploy-React-app-on-Heroku.app)
 * [22 06 2019 Redux self learning note](https://github.com/tomz12321/Pokedex-react/wiki/22-06-2019-Redux-self-learning-note)
 * [17 07 2019 Redux Middleware](https://github.com/tomz12321/Pokedex-react/wiki/17-07-2019-Redux-Middleware)
+* [22 11 2019 React Components](https://github.com/tomz12321/Pokedex-react/wiki/22-11-2019-Class-Component-and-Functional-Component)
